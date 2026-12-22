@@ -1,6 +1,6 @@
 # Hot Chips: Booth Rush
 
-**[Play it in the browser](https://danyua24.github.io/hot-chips-booth-rush/)**
+**[Play it in the browser](https://danyua24.github.io/hot-chips-booth-rush/)** · [Watch the 2-minute video](https://youtu.be/s5JD-I-4AtQ)
 
 Four seagulls, one fries truck, one button each. A 60-second party game for an event booth.
 
@@ -60,6 +60,7 @@ The clock starts when the frame with the chip has been drawn and stops at the br
 | `src/app.js` | Screens, input, staff menu |
 | `test/rush.test.cjs` | Tests |
 | `tools/inspect.cjs` | Runs WebStorm inspections from the command line |
+| `video/` | Renders the demo video frame by frame with scripted players |
 | `.idea/` | WebStorm project, inspection profile, run configurations |
 
 ## Origin
