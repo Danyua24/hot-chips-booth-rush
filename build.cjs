@@ -1,0 +1,10 @@
+// Packs everything into one offline file: dist/index.html
+const fs = require('node:fs'), assert = require('node:assert/strict')
+const code = ['rush', 'board', 'art', 'audio', 'scene', 'app'].map(n => fs.readFileSync(`src/${n}.js`, 'utf8')).join('\n')
+new Function(code)
+const page = fs.readFileSync('src/index.html', 'utf8').replace('/*INLINE*/', () => code)
+assert(!/https?:\/\/|\ssrc=|fetch\(|<iframe/i.test(page), 'the booth build must not touch the network')
+assert.equal(page.split('</script>').length, 2)
+fs.mkdirSync('dist', { recursive: true })
+fs.writeFileSync('dist/index.html', page)
+console.log('dist/index.html', Math.round(page.length / 1024), 'KB')

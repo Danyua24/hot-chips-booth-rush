@@ -1,0 +1,17 @@
+{
+  "name": "hot-chips-booth-rush",
+  "version": "1.0.0",
+  "description": "Four gulls, one fries truck, one button each. A 60-second event booth game that runs offline.",
+  "license": "MIT",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test test/rush.test.cjs",
+    "build": "node build.cjs",
+    "start": "node build.cjs && node serve.cjs",
+    "inspect": "node tools/inspect.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
